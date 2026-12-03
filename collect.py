@@ -251,8 +251,6 @@ if __name__ == "__main__":
     print(f"[{datetime.now(KST).strftime('%Y-%m-%d %H:%M')}] 수집 시작")
 
     failed = []
-    run_step("신용거래융자", collect_credit,        failed)
-    run_step("증시자금",     collect_mkt_fund,      failed)
     run_step("ADR",          collect_adr,           failed)
     run_step("특징주 뉴스",  collect_featured_news, failed)
 
